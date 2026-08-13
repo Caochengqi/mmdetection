@@ -1,0 +1,14 @@
+path: /mnt/disk3/caochengqi/Datasets/ours/rtmdet # 数据集所在路径
+train: images/train
+val: images/val
+test: images/test
+
+# Classes
+names:
+  0: eosinophil
+  1: lymphocyte
+  2: monocyte
+  3: neutrophil
+  4: blast
+  5: reactive lymphocyte
+nc: 6
